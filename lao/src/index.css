@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&family=Lexend:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #005da6;
+  --color-primary-container: #2377c7;
+  --color-on-primary: #ffffff;
+  --color-secondary: #615e56;
+  --color-tertiary: #7f5300;
+  --color-tertiary-fixed-dim: #ffb951;
+  --color-surface: #f8f9ff;
+  --color-on-surface: #191c21;
+  --color-on-surface-variant: #414751;
+  --color-outline-variant: #c1c7d3;
+  --color-background: #f8f9ff;
+
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-plus: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.font-elderly-headline {
+  font-family: "Plus Jakarta Sans";
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 52px;
+}
+
+.font-elderly-body {
+  font-family: "Lexend";
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.font-elderly-label {
+  font-family: "Lexend";
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.font-child-headline {
+  font-family: "Plus Jakarta Sans";
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.font-child-ui-game {
+  font-family: "Plus Jakarta Sans";
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.font-child-body {
+  font-family: "Lexend";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}

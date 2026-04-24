@@ -1,0 +1,13 @@
+{
+  "name": "Life Harmony Wisdom Platform",
+  "description": "An intergenerational wisdom-sharing platform bridging seniors and children through AI-extracted memories and gamified education.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered memory extraction",
+    "Real-time sentiment analysis",
+    "Gamified life education"
+  ]
+}
